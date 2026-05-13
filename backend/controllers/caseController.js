@@ -648,3 +648,17 @@ exports.getOverdueCases = async (req, res) => {
     });
   }
 };
+// module.exports = {
+//   getCases,
+//   getCase,
+//   createCase,
+//   updateCase,
+//   deleteCase,
+//   forwardCase,
+//   addComment,
+//   updateStatus,
+//   getCaseHistory,
+//   getMyCases,
+//   getOverdueCases,
+//   getActivityLog
+// };

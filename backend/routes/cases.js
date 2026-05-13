@@ -21,6 +21,7 @@ router.route('/')
   .get(getCases)
   .post(createCase);
 router.get('/my-cases', protect, getCases); //
+router.get('/overdue', protect, getOverdueCases);
 
 router.route('/:id')
   .get(getCase)
@@ -32,6 +33,5 @@ router.post('/:id/comment', authorizeDepartment, addComment);
 router.patch('/:id/status', authorizeDepartment, updateStatus);
 router.get('/:id/history', getCaseHistory);
 
-router.get('/overdue', protect, getOverdueCases);
 
 module.exports = router;
